@@ -7,3 +7,7 @@ while True:
     if kaam == "bas":
         break
     tasks.append(kaam)
+
+print("Tumhare kaam:")
+for task in tasks:
+    print("- " + task)
